@@ -1,0 +1,126 @@
+
+/* Background colors */
+
+.home {
+    background-color: yellow;
+}
+
+.page1 {
+    background-color: lime;
+}
+
+.page2 {
+    background-color: hotpink;
+}
+
+/* Navigation links */
+
+nav {
+    background-color: orange;
+    border: 5px dashed blue;
+    padding: 15px;
+    margin: 10px;
+}
+
+nav a {
+    color: blue;
+    font-size: 25px;
+    margin: 15px;
+}
+
+/* Headings */
+
+h1 {
+    color: red;
+    font-family: Comic Sans MS, cursive;
+    font-size: 60px;
+    text-align: center;
+}
+
+h2 {
+    color: purple;
+    font-size: 35px;
+}
+
+p {
+    color: blue;
+    font-size: 22px;
+}
+
+/* Repeated advertisements */
+
+.banner {
+    background-color: blue;
+    color: yellow;
+    font-size: 40px;
+    border: 8px dotted red;
+    padding: 20px;
+    margin: 30px;
+    position: relative;
+    left: 20px;
+}
+
+.advertisement {
+    background-color: red;
+    color: yellow;
+    padding: 10px;
+    position: absolute;
+    top: 160px;
+    right: 10px;
+}
+
+/* Product positioning */
+
+.product1 {
+    background-color: orange;
+    border: 6px solid purple;
+    padding: 15px;
+    float: left;
+    width: 35%;
+}
+
+.product2 {
+    background-color: cyan;
+    border: 5px dashed red;
+    padding: 10px;
+    float: right;
+    width: 35%;
+}
+
+.product3 {
+    background-color: yellow;
+    position: relative;
+    top: 20px;
+    left: 30px;
+    clear: both;
+}
+
+.product4 {
+    background-color: violet;
+    position: relative;
+    top: 10px;
+    left: 15px;
+}
+
+.product4 p:last-child {
+    position: absolute;
+    right: 10px;
+    bottom: 0;
+    background-color: orange;
+}
+
+/* Repeated inline text */
+
+span {
+    background-color: red;
+    color: yellow;
+    font-size: 28px;
+}
+
+/* Product pictures */
+
+img {
+    width: 180px;
+    border: 5px solid blue;
+    margin: 10px;
+}
